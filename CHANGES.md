@@ -1,3 +1,19 @@
+# VPS Hub 2.4.0-beta.4
+
+Rendimiento (tirones de FPS): las tareas periódicas arrancan desfasadas en vez de todas a la vez; la lista de hermandad se pide cada 45 s en vez de 20 s y los módulos que dependen de ella se agrupan (Alts, historial, social, crafting); los sonidos de clic ya no recorren toda la ventana cada 2 s; las marcas de misión en placas de nombre se agrupan; quitado un aviso interno del motor de objetos que se disparaba con cada objeto cargado.
+
+# VPS Hub 2.4.0-beta.3
+
+Removed guild position tracking and gathering map remnants. Campfire and waypoint updates run only while needed. Roster consumers refresh on changes and rank migrations reuse one statistics snapshot.
+
+# VPS Hub 2.4.0-beta.2 (2026-12-02)
+
+Verified sync sessions, queue failure propagation and send-time officer checks in Comm.lua. Version bump in Core.lua and VPSHub.toc.
+
+# VPS Hub 2.4.0-beta.1 (2026-12-02)
+
+Bounded communication queues, incremental sync and digest, recipe caching and profiling. Modified Comm.lua, Core.lua, SyncRules.lua, Modules/Trade/Crafting/Crafting.lua and VPSHub.toc.
+
 ## 2.3.3
 
 - ES: Ayudas de juego tiene acceso lateral. Los ajustes generales muestran menos categorias y recuperan los modulos y secciones por defecto. Los permisos de hermandad se conservan.
